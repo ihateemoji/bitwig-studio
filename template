@@ -1,13 +1,13 @@
 # Template file for 'bitwig-studio'
 pkgname=bitwig-studio
-version=6.1.7
+version=6.1.10
 revision=1
 archs="x86_64"
 short_desc="DAW for music production, remixing and live performance"
 license="custom:bitwig"
 homepage="https://bitwig.com/"
 distfiles="https://downloads.bitwig.com/flathub/BitwigStudio-${version}.zip"
-checksum=a93483246d8194dac6185f4fe66372f045fdfd37c1aaf06dbad623eabfde4c0c
+checksum=3d2f9e65f29d01d66a53f5ce98291ea65448a7af2c49d08bd9e449666e63ea52
 nostrip=yes
 restricted=yes
 repository=nonfree
